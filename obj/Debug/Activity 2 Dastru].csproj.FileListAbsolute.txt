@@ -1,0 +1,7 @@
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\obj\Debug\Activity 2 Dastru].csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\obj\Debug\Activity 2 Dastru].csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\bin\Debug\Activity 2 Dastru].exe.config
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\bin\Debug\Activity 2 Dastru].exe
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\bin\Debug\Activity 2 Dastru].pdb
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\obj\Debug\Activity 2 Dastru].exe
+C:\Users\ACT-STUDENT\Downloads\Activity 2 Dastru]\obj\Debug\Activity 2 Dastru].pdb
